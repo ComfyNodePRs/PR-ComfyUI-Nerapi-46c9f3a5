@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-nanobanana-gpt-image-2"
 description = "ComfyUI custom nodes for Nano-Banana (nano-banana-pro / nano-banana-2) and GPT-Image-2 image generation and editing, via the Nerapi API gateway. Text-to-image and image-to-image with up to 8 reference images."
-version = "1.0.0"
+version = "1.0.1"
 license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.9"
@@ -25,7 +25,7 @@ keywords = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Guguniaoer/ComfyUI-NanoBanana-GPT-Image-2"
+Repository = "https://github.com/Guguniaoer/ComfyUI-Nerapi"
 
 [tool.comfy]
 PublisherId = "guguniaoer"
