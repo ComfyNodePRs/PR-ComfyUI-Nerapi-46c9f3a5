@@ -1,4 +1,4 @@
-# ComfyUI-NanoBanana-GPT-Image-2
+# ComfyUI-Nerapi
 
 在 ComfyUI 里用 **Nano-Banana**（nano-banana-pro / nano-banana-2）和 **GPT-Image-2** 生图与图生图。两个独立节点，支持文生图、最多 8 张参考图的图生图。
 
@@ -26,7 +26,7 @@
 把整个文件夹放到 ComfyUI 的 `custom_nodes/` 目录，安装依赖后重启：
 
 ```bash
-cd ComfyUI/custom_nodes/ComfyUI-NanoBanana-GPT-Image-2
+cd ComfyUI/custom_nodes/ComfyUI-Nerapi
 pip install -r requirements.txt
 ```
 
