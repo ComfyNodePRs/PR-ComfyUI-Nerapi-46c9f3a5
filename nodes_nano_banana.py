@@ -42,7 +42,7 @@ class NerapiNanoBanana:
     RETURN_TYPES = ("IMAGE",)
     RETURN_NAMES = ("图像",)
     FUNCTION = "generate"
-    CATEGORY = "Nerapi"
+    CATEGORY = "Nano-Banana / GPT-Image"
 
     def generate(self, **kw):
         base_url = kw.get("接口地址", DEFAULT_BASE_URL)

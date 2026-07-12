@@ -1,5 +1,5 @@
 [project]
-name = "comfyui-nerapi"
+name = "comfyui-nanobanana-gpt-image-2"
 description = "Generate images with gpt-image-2 and nano-banana-pro (nano banana) through the Nerapi API gateway. Text-to-image and image-to-image (reference image via Nerapi image host)."
 version = "1.0.0"
 license = { text = "MIT" }
@@ -24,9 +24,9 @@ keywords = [
 ]
 
 [project.urls]
-Repository = "https://github.com/4280129-hash/ComfyUI-Nerapi"
+Repository = "https://github.com/Guguniaoer/ComfyUI-NanoBanana-GPT-Image-2"
 
 [tool.comfy]
 PublisherId = "your_publisher_id"
-DisplayName = "ComfyUI-Nerapi (gpt-image-2 & nano-banana)"
+DisplayName = "Nano-Banana & GPT-Image-2"
 Icon = ""

@@ -7,8 +7,8 @@ NODE_CLASS_MAPPINGS = {
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "NerapiGPTImage2": "Nerapi gpt-image-2",
-    "NerapiNanoBanana": "Nerapi nano-banana",
+    "NerapiGPTImage2": "GPT-Image-2",
+    "NerapiNanoBanana": "Nano-Banana",
 }
 
 # 前端扩展目录（用于动态过滤 nano-banana 的比例下拉）
