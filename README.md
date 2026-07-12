@@ -61,10 +61,6 @@ pip install -r requirements.txt
 
 ⚠️ 图床上传**需账户余额 > 0**；图床链接约 6 小时有效、文件 1 天后清理，仅供「上传后立即生图」。
 
-## 工作原理
-
-nerapi 图片接口是异步任务制，两个模型走同一端点：提交 `POST /v1/api/generate` 拿任务 id → 每隔几秒 `GET /v1/api/result?id=...` 轮询 → `succeeded` 时从 `results[0].url` 下载图片。ComfyUI 节点用异步轮询比同步更抗超时。
-
 ## 快速测试（不进 ComfyUI）
 
 用 `test_api.py` 先验证 key 和接口通不通：
@@ -76,16 +72,6 @@ python test_api.py --key sk-你的key --model nano-banana-pro --size 2K --ratio 
 ```
 
 成功会把图存成 `nerapi_test_output.png`。401=key 错误，提示 balance=余额不足，400=模型名/参数不对。
-
-## 发布到 ComfyUI Registry
-
-已备好 `pyproject.toml` 和 `.github/workflows/publish.yml`。发布步骤：
-
-1. 把代码推到公开 GitHub 仓库。
-2. 上 [registry.comfy.org](https://registry.comfy.org) 创建 Publisher，拿 Publisher ID 和 API Key。
-3. 改 `pyproject.toml` 的 `PublisherId`、`[project.urls].Repository`，以及 `publish.yml` 里的用户名。
-4. 在 GitHub 仓库 Settings → Secrets → Actions 新增 `REGISTRY_ACCESS_TOKEN` = 你的 API Key。
-5. 改 `version` 后 push，自动发布。
 
 ## 备注
 
