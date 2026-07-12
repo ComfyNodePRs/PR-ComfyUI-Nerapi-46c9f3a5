@@ -44,12 +44,15 @@ pip install -r requirements.txt
 - **比例**：如 `1:1`、`16:9`（`1:4/4:1/1:8/8:1` 仅 nano-banana-2 可用，选 pro 时自动隐藏）
 - **清晰度**：`1K / 2K / 4K`
 - 可选：**图片1~图片8**（参考图，图生图用）、接口地址、轮询间隔、超时秒数
+<img width="2876" height="1712" alt="1" src="https://github.com/user-attachments/assets/8e1041a6-8ee8-4353-980d-d7212ab5e7ce" />
+<img width="2688" height="1779" alt="2" src="https://github.com/user-attachments/assets/f9dae481-2963-4621-8466-b8b357dcbf29" />
 
 ### GPT-Image-2
 
 - **密钥 / 提示词**：同上
 - **比例**：默认 `1:1`（固定 1K 分辨率）
 - 可选：**图片1~图片8**、接口地址、轮询间隔、超时秒数
+![Uploading 3.png…]()
 
 ## 参考图（图生图）如何工作
 
