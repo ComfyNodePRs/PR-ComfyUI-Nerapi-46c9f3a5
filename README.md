@@ -26,6 +26,7 @@
 把整个文件夹放到 ComfyUI 的 `custom_nodes/` 目录，安装依赖后重启：
 
 ```bash
+git clone https://github.com/Guguniaoer/ComfyUI-Nerapi.git
 cd ComfyUI/custom_nodes/ComfyUI-Nerapi
 pip install -r requirements.txt
 ```
