@@ -52,7 +52,7 @@ pip install -r requirements.txt
 - **密钥 / 提示词**：同上
 - **比例**：默认 `1:1`（固定 1K 分辨率）
 - 可选：**图片1~图片8**、接口地址、轮询间隔、超时秒数
-![Uploading 3.png…]()
+<img width="2870" height="1662" alt="3" src="https://github.com/user-attachments/assets/cbc23ed6-6d2c-49c4-9f63-275e477b3ef8" />
 
 ## 参考图（图生图）如何工作
 
